@@ -344,19 +344,10 @@
     z-index: 1;
     flex: 1;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: clamp(1.2rem, 3vw, 2.2rem);
     min-height: 100svh;
     padding: 5rem 1rem;
-  }
-  .hero-expand__logo {
-    width: clamp(84px, 9vw, 132px);
-    height: auto;
-    border-radius: 12px;
-    box-shadow: 0 15px 40px rgb(47 74 60 / 0.4);
-    transition: opacity 0.2s linear;
   }
   .hero-expand__title-row {
     position: relative;
@@ -364,7 +355,7 @@
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    max-width: 34rem;
+    max-width: 56rem;
     margin: 0 auto;
   }
   .hero-expand__word {
@@ -776,7 +767,6 @@
     <p class="hero-expand__eyebrow hero-expand__eyebrow--right">Siargao, Philippines</p>
 
     <div class="hero-expand__stage">
-      <img class="hero-expand__logo" src="Photo%20updated/logo-full.jpg" alt="" aria-hidden="true">
       <div class="hero-expand__title-row">
         <span class="hero-expand__word">Ananda</span>
         <div class="hero-expand__media" id="heroExpandMedia">
@@ -944,7 +934,7 @@
     var scrim = document.getElementById('heroExpandScrim');
     var content = document.getElementById('heroExpandContent');
     var skip = document.getElementById('heroSkip');
-    var words = document.querySelectorAll('.hero-expand__word, .hero-expand__logo');
+    var words = document.querySelectorAll('.hero-expand__word');
     if (!section || !bg || !media || !scrim || !content) return;
 
     if (prefersReduced) return; // CSS default state already shows a static, fully-visible hero
@@ -972,7 +962,7 @@
       bg.style.opacity = String(1 - progress);
       scrim.style.opacity = String(Math.max(0.12, 0.55 - progress * 0.43));
 
-      // Words and logo fade out as the media takes over the screen.
+      // Words fade out as the media takes over the screen.
       var wordFade = clamp(progress / 0.35, 0, 1);
       words.forEach(function (el) {
         el.style.opacity = String(1 - wordFade);
