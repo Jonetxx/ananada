@@ -361,7 +361,7 @@
   .hero-expand__word {
     font-family: var(--serif);
     font-weight: 500;
-    font-size: clamp(1.7rem, 6vw, 4rem);
+    font-size: clamp(1rem, 5.2vw, 4rem);
     line-height: 1;
     white-space: nowrap;
     color: var(--ink-on-dark);
@@ -946,16 +946,22 @@
     var fullyExpanded = false;
     var showContent = false;
     var touchStartY = 0;
-    var startW = 260;
-    var startH = 340;
 
     function clamp(v, min, max) { return Math.min(Math.max(v, min), max); }
+
+    // The collapsed box scales down on narrow viewports so it never grows
+    // wider than the gap between the flanking "Ananda"/"Bungalows" words.
+    function getStartSize(vw) {
+      var w = Math.min(260, vw * 0.32);
+      return { w: w, h: w * (340 / 260) };
+    }
 
     function render() {
       var vw = window.innerWidth;
       var vh = window.innerHeight;
-      var w = startW + progress * (vw - startW);
-      var h = startH + progress * (vh - startH);
+      var start = getStartSize(vw);
+      var w = start.w + progress * (vw - start.w);
+      var h = start.h + progress * (vh - start.h);
       media.style.width = w + 'px';
       media.style.height = h + 'px';
       media.style.borderRadius = (16 * (1 - progress)) + 'px';
