@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude plugin *)",
+      "WebFetch(domain:fr.airbnb.ch)",
+      "WebFetch(domain:www.booking.com)",
+      "Bash(node /Users/jonas/Documents/Claude/.claude/skills/impeccable/scripts/context.mjs)",
+      "Skill(impeccable)",
+      "Skill(impeccable:*)",
+      "Bash(node /Users/jonas/Documents/Claude/.claude/skills/impeccable/scripts/palette.mjs)",
+      "Bash(node /Users/jonas/Documents/Claude/.claude/skills/impeccable/scripts/detect-csp.mjs)",
+      "Bash(sips --help)"
+    ]
+  }
+}

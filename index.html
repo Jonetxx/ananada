@@ -1,0 +1,1157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');</script>
+<title>Ananda Bungalows — General Luna, Siargao</title>
+<meta name="description" content="A quiet bungalow retreat in General Luna, Siargao. Book directly through Airbnb or Booking.com.">
+<link rel="icon" type="image/png" sizes="32x32" href="Photo%20updated/favicon-32.png">
+<link rel="icon" type="image/png" sizes="256x256" href="Photo%20updated/favicon-256.png">
+<link rel="apple-touch-icon" href="Photo%20updated/apple-touch-icon.png">
+
+<!-- Social preview metadata. Replace "https://YOUR-DOMAIN-HERE" with the live production URL before launch — social platforms require an absolute URL for og:url/og:image. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ananda Bungalows">
+<meta property="og:title" content="Ananda Bungalows — General Luna, Siargao">
+<meta property="og:description" content="A quiet bungalow retreat in General Luna, Siargao. Book directly through Airbnb or Booking.com.">
+<meta property="og:url" content="https://YOUR-DOMAIN-HERE/">
+<meta property="og:image" content="https://YOUR-DOMAIN-HERE/Photo%20updated/10.jpg">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="1024">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ananda Bungalows — General Luna, Siargao">
+<meta name="twitter:description" content="A quiet bungalow retreat in General Luna, Siargao. Book directly through Airbnb or Booking.com.">
+<meta name="twitter:image" content="https://YOUR-DOMAIN-HERE/Photo%20updated/10.jpg">
+<link rel="canonical" href="https://YOUR-DOMAIN-HERE/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="preload" as="image" href="Photo%20updated/10.jpg" fetchpriority="high">
+
+<style>
+  :root {
+    /* Source palette */
+    --palm:        #2F4A3C; /* deep palm green */
+    --offwhite:    #FAF6EE; /* primary background */
+    --sand:        #E8DCC8; /* secondary/neutral background */
+    --terracotta:  #C97B4A; /* secondary accent (fills, icons, non-text) */
+    --coral:       #E8664A; /* CTA highlight, used sparingly */
+
+    /* Roles */
+    --bg:            var(--offwhite);          /* primary canvas: body, plain sections */
+    --bg-dark:       var(--palm);               /* dark UI: footer, floating bar, photo scrims */
+    --surface:       var(--sand);               /* secondary/neutral bg: split-text panels */
+
+    --ink:           #1E2B23;                   /* text on off-white/sand, ~9-11:1 */
+    --muted:         #4E5E54;                   /* secondary text on off-white/sand, >=5:1 */
+    --ink-on-dark:   var(--offwhite);           /* text on palm green / photo scrims, ~9:1 */
+    --muted-on-dark: rgb(250 246 238 / 0.72);   /* secondary text on palm green / photo scrims */
+
+    --primary:       var(--coral);              /* single most important CTA fill, used sparingly */
+    --primary-hover: #d8543a;
+    --primary-ink:   #1E2B23;                   /* dark ink on coral clears AA (4.5:1); off-white fails (3:1) */
+
+    --accent:        #8C4F2C;                   /* terracotta, darkened for text use on light bg (kickers/labels) */
+    --terracotta-on-dark: #D68C61;              /* terracotta borders/marks on palm green or photo scrims */
+
+    --line:          var(--sand);               /* hairlines/dividers on light bg */
+    --line-on-dark:  rgb(250 246 238 / 0.18);   /* hairlines/dividers on palm green */
+
+    --serif: 'Fraunces', serif;
+    --sans: 'Inter', sans-serif;
+
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    --container: min(72rem, 92vw);
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { max-width: 100%; display: block; }
+
+  a { color: inherit; }
+
+  h1, h2, h3 {
+    font-family: var(--serif);
+    font-weight: 500;
+    margin: 0;
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  p { text-wrap: pretty; }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* ---------- Buttons ---------- */
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    padding: 0.95em 1.9em;
+    font-family: var(--sans);
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    transition: background-color 0.4s var(--ease), border-color 0.4s var(--ease), transform 0.4s var(--ease);
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:active { transform: translateY(0); }
+
+  .btn--primary {
+    background: var(--primary);
+    color: var(--primary-ink);
+  }
+  .btn--primary:hover { background: var(--primary-hover); }
+
+  .btn--secondary {
+    background: transparent;
+    color: var(--ink-on-dark);
+    border-color: var(--terracotta-on-dark);
+  }
+  .btn--secondary:hover { border-color: var(--ink-on-dark); }
+
+  .btn--ghost {
+    background: oklch(1 0 0 / 0.08);
+    color: var(--ink-on-dark);
+    border-color: oklch(1 0 0 / 0.16);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    font-size: 0.85rem;
+    padding: 0.7em 1.3em;
+  }
+  .btn--ghost:hover { background: oklch(1 0 0 / 0.14); }
+
+  .cta-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.85rem;
+  }
+  .cta-row .btn {
+    width: 100%;
+  }
+  @media (max-width: 480px) {
+    .cta-row { grid-template-columns: 1fr; }
+  }
+
+  /* ---------- Floating book bar ---------- */
+
+  .float-bar {
+    position: fixed;
+    left: 50%;
+    bottom: 1.4rem;
+    transform: translate(-50%, 140%);
+    z-index: 50;
+    display: flex;
+    gap: 0.6rem;
+    padding: 0.55rem;
+    border-radius: 999px;
+    background: rgb(47 74 60 / 0.85);
+    border: 1px solid var(--line-on-dark);
+    backdrop-filter: blur(16px) saturate(1.2);
+    -webkit-backdrop-filter: blur(16px) saturate(1.2);
+    box-shadow: 0 12px 40px rgb(47 74 60 / 0.4);
+    transition: transform 0.6s var(--ease), opacity 0.6s var(--ease);
+    opacity: 0;
+  }
+  .float-bar.is-visible {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+  .float-bar.is-hidden-cta {
+    transform: translate(-50%, 140%);
+    opacity: 0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .float-bar { transition: opacity 0.3s linear; }
+  }
+  @media (max-width: 640px) {
+    .float-bar .btn { font-size: 0.82rem; padding: 0.75em 1.2em; }
+  }
+  .float-bar__logo {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  /* ---------- Reveal-on-scroll ---------- */
+  /* Hidden only once .js confirms the script that reveals them is running —
+     content stays visible by default if JavaScript fails or is blocked. */
+
+  .js .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+  }
+  .js .reveal.is-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .js .reveal-photo {
+    opacity: 0;
+    transition: opacity 1.2s var(--ease);
+  }
+  .js .reveal-photo.is-in { opacity: 1; }
+  .js .reveal-mark {
+    opacity: 0;
+    transform: scale(0.92);
+    transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+  }
+  .js .reveal-mark.is-in { opacity: 1; transform: scale(1); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .js .reveal, .js .reveal-photo, .js .reveal-mark {
+      transition: opacity 0.4s linear !important;
+      transform: none !important;
+    }
+  }
+
+  /* stagger children */
+  .reveal-group > * { transition-delay: calc(var(--i, 0) * 90ms); }
+
+  /* ---------- Full-bleed photo section ---------- */
+
+  .photo-section {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+  }
+  .photo-section img.bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+  }
+  .photo-section img.bg[data-parallax] {
+    top: -18%;
+    bottom: auto;
+    height: 136%;
+    will-change: transform;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .photo-section img.bg[data-parallax] {
+      top: 0;
+      height: 100%;
+      transform: none !important;
+    }
+  }
+  .photo-section .scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(to top, rgb(47 74 60 / 0.82) 0%, rgb(47 74 60 / 0.18) 45%, transparent 70%);
+  }
+  .photo-section .scrim--top {
+    background: linear-gradient(to top, rgb(47 74 60 / 0.82) 0%, rgb(47 74 60 / 0.12) 40%, rgb(47 74 60 / 0.6) 100%);
+  }
+  .photo-section .content {
+    position: relative;
+    z-index: 2;
+    width: var(--container);
+    margin: 0 auto;
+    padding-block: 4.5rem;
+    color: var(--ink-on-dark);
+  }
+
+  /* ---------- Hero (scroll-expand) ---------- */
+
+  .hero-expand {
+    position: relative;
+    min-height: 100svh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .hero-expand__bg-wrap {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+  .hero-expand__bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: opacity 0.1s linear;
+  }
+  .hero-expand__bg-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgb(47 74 60 / 0.7) 0%, rgb(47 74 60 / 0.12) 45%, rgb(47 74 60 / 0.5) 100%);
+  }
+  .hero-expand__eyebrow {
+    position: absolute;
+    top: 2.2rem;
+    z-index: 2;
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+    color: var(--ink-on-dark);
+    opacity: 0.9;
+    margin: 0;
+  }
+  .hero-expand__eyebrow--left { left: 1.75rem; }
+  .hero-expand__eyebrow--right { right: 1.75rem; }
+  @media (max-width: 640px) {
+    .hero-expand__eyebrow { font-size: 0.7rem; }
+    .hero-expand__eyebrow--left { left: 1.1rem; }
+    .hero-expand__eyebrow--right { right: 1.1rem; }
+  }
+
+  .hero-expand__stage {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(1.2rem, 3vw, 2.2rem);
+    min-height: 100svh;
+    padding: 5rem 1rem;
+  }
+  .hero-expand__logo {
+    width: clamp(84px, 9vw, 132px);
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgb(47 74 60 / 0.4);
+    transition: opacity 0.2s linear;
+  }
+  .hero-expand__title-row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 34rem;
+    margin: 0 auto;
+  }
+  .hero-expand__word {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(1.7rem, 6vw, 4rem);
+    line-height: 1;
+    white-space: nowrap;
+    color: var(--ink-on-dark);
+    transition: opacity 0.2s linear;
+  }
+  /* The media box is centered independently of the flex row (absolutely
+     positioned + centered via transform) so growing it can never push the
+     two words wider than the screen — see hero scroll-expand script. */
+  .hero-expand__media {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    width: min(60vw, 900px);
+    height: min(56vh, 560px);
+    max-width: 100vw;
+    max-height: 100svh;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 25px 70px rgb(47 74 60 / 0.5);
+    transition: border-radius 0.2s linear;
+  }
+  .hero-expand__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-expand__media-scrim {
+    position: absolute;
+    inset: 0;
+    background: rgb(47 74 60 / 0.28);
+    transition: opacity 0.15s linear;
+  }
+
+  .hero-expand__skip {
+    position: absolute;
+    bottom: 1.6rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    color: var(--muted-on-dark);
+    text-decoration: none;
+    padding: 0.5em 0.9em;
+    transition: color 0.3s var(--ease), opacity 0.4s var(--ease);
+  }
+  .hero-expand__skip:hover { color: var(--ink-on-dark); }
+  .hero-expand.is-expanded .hero-expand__skip {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .hero-expand__content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.6rem;
+    padding: 0 1.5rem 2.5rem;
+  }
+  .hero-expand.js-active .hero-expand__content {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.7s var(--ease);
+  }
+  .hero-expand.js-active .hero-expand__content.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .hero-expand__tagline {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(1.1rem, 2.4vw, 1.5rem);
+    color: var(--ink-on-dark);
+    max-width: 30ch;
+    margin: 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-expand__media,
+    .hero-expand__bg,
+    .hero-expand__media-scrim { transition: none !important; }
+  }
+
+  /* ---------- Intro ---------- */
+
+  .intro {
+    padding: 7rem 0;
+  }
+  .intro .content {
+    width: var(--container);
+    margin: 0 auto;
+    max-width: 42rem;
+  }
+  .intro p {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(1.4rem, 3vw, 2.1rem);
+    line-height: 1.35;
+    color: var(--ink);
+  }
+  .intro p em {
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* ---------- Reveal photo caption ---------- */
+
+  .reveal-caption {
+    max-width: 34rem;
+  }
+  .reveal-caption h2 {
+    font-size: clamp(1.8rem, 3.6vw, 2.6rem);
+    margin-bottom: 0.6rem;
+  }
+  .reveal-caption p {
+    color: var(--ink-on-dark);
+    opacity: 0.85;
+    font-size: 1.05rem;
+    max-width: 46ch;
+  }
+
+  /* ---------- Split sections ---------- */
+
+  .split {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 900px) {
+    .split { grid-template-columns: 1.15fr 0.85fr; align-items: stretch; }
+    .split--reverse { direction: rtl; }
+    .split--reverse > * { direction: ltr; }
+  }
+  .split figure {
+    margin: 0;
+    position: relative;
+    min-height: 60vh;
+  }
+  .split figure img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .split-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem var(--split-pad, 5vw);
+    background: var(--surface);
+  }
+  .split-text .kicker {
+    color: var(--accent);
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.9rem;
+  }
+  .split-text h2 {
+    font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+    margin-bottom: 1rem;
+  }
+  .split-text p {
+    color: var(--muted);
+    font-size: 1.05rem;
+    max-width: 40ch;
+  }
+  .split figure.figure--contain {
+    background: var(--surface);
+  }
+  .split figure.figure--contain img {
+    object-fit: contain;
+  }
+  /* ---------- Island / environment ---------- */
+
+  .island-banner {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 21 / 9;
+    overflow: hidden;
+    background: var(--bg-dark);
+  }
+  .island-banner video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  @media (max-width: 760px) {
+    .island-banner { aspect-ratio: 4 / 3; }
+  }
+  .island-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding: 4rem var(--split-pad, 5vw);
+  }
+  @media (min-width: 900px) {
+    .island-row { grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem; }
+  }
+  .island-text.split-text {
+    background: transparent;
+    padding: 0;
+  }
+  .island-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+  }
+  .island-photos figure {
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+    aspect-ratio: 3 / 2;
+    background: var(--surface);
+  }
+  .island-photos img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* ---------- Gallery: sticky masonry ---------- */
+
+  .gallery {
+    padding: 6rem 0;
+  }
+  .gallery > .heading {
+    width: var(--container);
+    margin: 0 auto 3.5rem;
+    max-width: 34rem;
+  }
+  .gallery > .heading .kicker {
+    display: block;
+    color: var(--accent);
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.9rem;
+  }
+  .gallery > .heading h2 {
+    font-size: clamp(1.8rem, 3.4vw, 2.5rem);
+  }
+  .gallery-grid {
+    width: var(--container);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
+    gap: 1.4rem;
+  }
+  .gallery-col {
+    display: grid;
+    gap: 1.4rem;
+  }
+  .gallery-col--sticky {
+    position: sticky;
+    top: 6vh;
+    height: 88vh;
+    grid-template-rows: repeat(3, 1fr);
+  }
+  .gallery-col figure {
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+    aspect-ratio: 4 / 5;
+  }
+  .gallery-col--sticky figure {
+    aspect-ratio: auto;
+    height: 100%;
+  }
+  .gallery-col figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1.4s var(--ease);
+  }
+  .gallery-col figure:hover img { transform: scale(1.04); }
+  @media (max-width: 760px) {
+    .gallery-grid { grid-template-columns: 1fr; }
+    .gallery-col--sticky { position: static; height: auto; grid-template-rows: none; }
+  }
+
+  /* ---------- Place section ---------- */
+
+  .place .content { max-width: 38rem; }
+  .place h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem; }
+  .place p { font-size: 1.1rem; opacity: 0.9; max-width: 44ch; }
+
+  /* ---------- Final CTA ---------- */
+
+  .final-cta {
+    align-items: center;
+    text-align: center;
+  }
+  /* Text here sits mid-photo (align-items:center) rather than at the bottom
+     like other photo-sections, where the default scrim is nearly transparent
+     — flatten it to a uniform, verified-AA-contrast overlay instead. */
+  .final-cta .scrim {
+    background: rgb(47 74 60 / 0.6);
+  }
+  .final-cta .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.8rem;
+    padding-block: 8rem;
+  }
+  .final-cta h2 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    max-width: 16ch;
+  }
+  .final-cta .sub {
+    color: var(--ink-on-dark);
+    opacity: 0.85;
+    max-width: 40ch;
+    font-size: 1.05rem;
+  }
+
+  /* ---------- Footer ---------- */
+
+  footer {
+    padding: 3.5rem 0 3rem;
+    background: var(--bg-dark);
+    color: var(--ink-on-dark);
+    border-top: 1px solid var(--line-on-dark);
+  }
+  footer .content {
+    width: var(--container);
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  footer .footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  footer .footer-logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  footer .brand {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+  }
+  footer .location {
+    color: var(--muted-on-dark);
+    font-size: 0.9rem;
+    margin-top: 0.3rem;
+  }
+  footer .links {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+  }
+  footer .disclaimer {
+    width: 100%;
+    color: var(--muted-on-dark);
+    font-size: 0.8rem;
+    margin-top: 2rem;
+    max-width: 60ch;
+  }
+</style>
+</head>
+<body>
+
+<a class="visually-hidden" href="#main">Skip to content</a>
+
+<div class="float-bar" id="floatBar" role="complementary" aria-label="Book Ananda">
+  <img class="float-bar__logo" src="Photo%20updated/logo-full.jpg" alt="" aria-hidden="true">
+  <a class="btn btn--ghost" href="https://fr.airbnb.ch/rooms/1044431688285925663?source_impression_id=p3_1785310633_P3G4YGzbE-kfM6YC" target="_blank" rel="noopener">Airbnb</a>
+  <a class="btn btn--ghost" href="https://www.booking.com/hotel/ph/ananda-bungalows-siargao-general-luna.fr.html?aid=356980&label=gog235jc-10CAsotAFCJWFuYW5kYS1idW5nYWxvd3Mtc2lhcmdhby1nZW5lcmFsLWx1bmFICVgDaCyIAQGYATO4AQfIAQ3YAQPoAQH4AQGIAgGoAgG4AqyYnNMGwAIB0gIkNWZjODFmNWMtYzI2NS00Y2UzLTllNDEtNzhmM2E4ZDZkODcy2AIB4AIB&sid=faf1bf2fb3a3a736b1a99b808626db68&dest_id=-2426399&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1785138229&srpvid=56a636563b0c0dc5&type=total&ucfs=1&" target="_blank" rel="noopener">Booking.com</a>
+</div>
+
+<main id="main">
+
+  <!-- HERO: scroll-expand reveal -->
+  <section class="hero-expand" id="heroExpand">
+    <h1 class="visually-hidden">Ananda Bungalows — General Luna, Siargao</h1>
+    <div class="hero-expand__bg-wrap">
+      <img class="hero-expand__bg" id="heroExpandBg" src="Photo%20updated/10.jpg" alt="Palm trees framing a turquoise reef break at sunrise, with a lone fisherman's boat off the coast of Siargao" fetchpriority="high">
+      <div class="hero-expand__bg-scrim" aria-hidden="true"></div>
+    </div>
+
+    <p class="hero-expand__eyebrow hero-expand__eyebrow--left">General Luna</p>
+    <p class="hero-expand__eyebrow hero-expand__eyebrow--right">Siargao, Philippines</p>
+
+    <div class="hero-expand__stage">
+      <img class="hero-expand__logo" src="Photo%20updated/logo-full.jpg" alt="" aria-hidden="true">
+      <div class="hero-expand__title-row">
+        <span class="hero-expand__word">Ananda</span>
+        <div class="hero-expand__media" id="heroExpandMedia">
+          <img src="Photo%20updated/3.jpg" alt="Shaded porch with a surfboard leaning against the railing, overlooking a tropical garden" fetchpriority="high">
+          <div class="hero-expand__media-scrim" id="heroExpandScrim" aria-hidden="true"></div>
+        </div>
+        <span class="hero-expand__word">Bungalows</span>
+      </div>
+    </div>
+
+    <a class="hero-expand__skip" href="#intro" id="heroSkip">Skip intro <span aria-hidden="true">&darr;</span></a>
+
+    <div class="hero-expand__content" id="heroExpandContent">
+      <p class="hero-expand__tagline">Bungalows built for slowness.</p>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="https://fr.airbnb.ch/rooms/1044431688285925663?source_impression_id=p3_1785310633_P3G4YGzbE-kfM6YC" target="_blank" rel="noopener">Book on Airbnb</a>
+        <a class="btn btn--secondary" href="https://www.booking.com/hotel/ph/ananda-bungalows-siargao-general-luna.fr.html?aid=356980&label=gog235jc-10CAsotAFCJWFuYW5kYS1idW5nYWxvd3Mtc2lhcmdhby1nZW5lcmFsLWx1bmFICVgDaCyIAQGYATO4AQfIAQ3YAQPoAQH4AQGIAgGoAgG4AqyYnNMGwAIB0gIkNWZjODFmNWMtYzI2NS00Y2UzLTllNDEtNzhmM2E4ZDZkODcy2AIB4AIB&sid=faf1bf2fb3a3a736b1a99b808626db68&dest_id=-2426399&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1785138229&srpvid=56a636563b0c0dc5&type=total&ucfs=1&" target="_blank" rel="noopener">Book on Booking.com</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro reveal" id="intro">
+    <div class="content">
+      <p>Ananda was built the way the island moves &mdash; <em>unhurried.</em> Sun-warmed concrete, dark teak, hand-finished textures, and just enough quiet to remember why you came.</p>
+    </div>
+  </section>
+
+  <!-- REVEAL: exterior -->
+  <section class="photo-section" style="min-height:100svh;">
+    <img class="bg reveal-photo" src="Photo%20updated/5.jpg" alt="Twin gable-roofed bungalows framed by palm trees and tropical garden, with wooden steps leading to each porch" loading="lazy" data-parallax="0.16">
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="content reveal-caption reveal">
+      <h2>Arrive somewhere someone already loves.</h2>
+      <p>Tucked into the greenery of General Luna &mdash; Siargao's surf town &mdash; Ananda sits quietly among its own gardens, a few steps from the everyday rhythm of the island.</p>
+    </div>
+  </section>
+
+  <!-- GALLERY: sticky masonry -->
+  <section class="gallery">
+    <div class="heading reveal">
+      <span class="kicker">The gallery</span>
+      <h2>Every corner, worth a look.</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-col reveal-group">
+        <figure class="reveal-mark" style="--i:0">
+          <img src="Photo%20updated/2.jpg" alt="Two low platform beds with white linen and rust-colored pillows beneath a vaulted ceiling and rattan pendant light" loading="lazy">
+        </figure>
+        <figure class="reveal-mark" style="--i:1">
+          <img src="Photo%20updated/1.jpg" alt="Concrete bathroom with a hand-painted palm and ocean mural above an open rain shower" loading="lazy">
+        </figure>
+        <figure class="reveal-mark" style="--i:2">
+          <img src="Photo%20updated/6.jpg" alt="Loft bedroom with a wooden staircase, kitchenette nook, and indigo patterned linens" loading="lazy">
+        </figure>
+      </div>
+      <div class="gallery-col gallery-col--sticky reveal-group">
+        <figure class="reveal-mark" style="--i:0">
+          <img src="Photo%20updated/10.jpg" alt="Palm trees framing a turquoise reef break at sunrise, with a lone fisherman's boat off the coast of Siargao" loading="lazy">
+        </figure>
+        <figure class="reveal-mark" style="--i:1">
+          <img src="Photo%20updated/5.jpg" alt="Twin gable-roofed bungalows framed by palm trees and tropical garden, with wooden steps leading to each porch" loading="lazy">
+        </figure>
+        <figure class="reveal-mark" style="--i:2">
+          <img src="Photo%20updated/8.jpg" alt="Rustic workspace corner with a wooden desk, rolled towels, and a bamboo clothes rack" loading="lazy">
+        </figure>
+      </div>
+      <div class="gallery-col reveal-group">
+        <figure class="reveal-mark" style="--i:0">
+          <img src="Photo%20updated/3.jpg" alt="Shaded porch with a surfboard leaning against the railing, overlooking a tropical garden" loading="lazy">
+        </figure>
+        <figure class="reveal-mark" style="--i:1">
+          <img src="Photo%20updated/7.jpg" alt="Surfboard resting on a covered porch beneath green jungle canopy" loading="lazy">
+        </figure>
+        <figure class="reveal-mark" style="--i:2">
+          <img src="Photo%20updated/4.jpg" alt="Motorbikes parked outside thatched-roof common areas at dusk, string lights overhead" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ISLAND / environment -->
+  <section class="island">
+    <div class="island-banner">
+      <video id="islandVideo" class="reveal-photo" muted loop playsinline preload="none" poster="Photo%20updated/siargao-aerial-poster.jpg" aria-hidden="true">
+        <source src="Photo%20updated/siargao-aerial.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="island-row">
+      <div class="split-text island-text reveal">
+        <span class="kicker">The island</span>
+        <h2>An island, not just a stay.</h2>
+        <p>Siargao's beating heart &mdash; surf, sunsets, and a slower kind of speed. Ananda sits quietly in the middle of it, close enough to everything, far enough from nothing.</p>
+        <p>Coconut roads, fishing boats, kids playing barefoot till dusk &mdash; it's an island rhythm that rarely hurries, just a few minutes from your porch.</p>
+      </div>
+      <div class="island-photos reveal-group">
+        <figure class="reveal-mark" style="--i:0">
+          <img src="Photo%20updated/island-kids.jpg" alt="Local children sitting together at the edge of a coconut grove" loading="lazy">
+        </figure>
+        <figure class="reveal-mark" style="--i:1">
+          <img src="Photo%20updated/island-boat.jpg" alt="A boatman perched on the bow of a traditional outrigger banca, heading toward the coastline" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="photo-section final-cta">
+    <img class="bg reveal-photo" src="Photo%20updated/6.jpg" alt="Warm loft bedroom interior lit at dusk" loading="lazy" data-parallax="0.18">
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="content">
+      <h2 class="reveal">Come stay a while.</h2>
+      <p class="sub reveal">Five distinct bungalows, one quiet garden. Ananda is booked directly through Airbnb and Booking.com &mdash; real availability, real rates, no detours.</p>
+      <div class="cta-row reveal">
+        <a class="btn btn--primary" href="https://fr.airbnb.ch/rooms/1044431688285925663?source_impression_id=p3_1785310633_P3G4YGzbE-kfM6YC" target="_blank" rel="noopener">Book on Airbnb</a>
+        <a class="btn btn--secondary" href="https://www.booking.com/hotel/ph/ananda-bungalows-siargao-general-luna.fr.html?aid=356980&label=gog235jc-10CAsotAFCJWFuYW5kYS1idW5nYWxvd3Mtc2lhcmdhby1nZW5lcmFsLWx1bmFICVgDaCyIAQGYATO4AQfIAQ3YAQPoAQH4AQGIAgGoAgG4AqyYnNMGwAIB0gIkNWZjODFmNWMtYzI2NS00Y2UzLTllNDEtNzhmM2E4ZDZkODcy2AIB4AIB&sid=faf1bf2fb3a3a736b1a99b808626db68&dest_id=-2426399&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1785138229&srpvid=56a636563b0c0dc5&type=total&ucfs=1&" target="_blank" rel="noopener">Book on Booking.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="footer">
+  <div class="content">
+    <div class="footer-brand">
+      <img class="footer-logo" src="Photo%20updated/logo-full.jpg" alt="Ananda Bungalows crest">
+      <div>
+        <div class="brand">Ananda</div>
+        <div class="location">General Luna, Siargao, Philippines</div>
+      </div>
+    </div>
+    <div class="links">
+      <a class="btn btn--secondary" href="https://fr.airbnb.ch/rooms/1044431688285925663?source_impression_id=p3_1785310633_P3G4YGzbE-kfM6YC" target="_blank" rel="noopener">Airbnb</a>
+      <a class="btn btn--secondary" href="https://www.booking.com/hotel/ph/ananda-bungalows-siargao-general-luna.fr.html?aid=356980&label=gog235jc-10CAsotAFCJWFuYW5kYS1idW5nYWxvd3Mtc2lhcmdhby1nZW5lcmFsLWx1bmFICVgDaCyIAQGYATO4AQfIAQ3YAQPoAQH4AQGIAgGoAgG4AqyYnNMGwAIB0gIkNWZjODFmNWMtYzI2NS00Y2UzLTllNDEtNzhmM2E4ZDZkODcy2AIB4AIB&sid=faf1bf2fb3a3a736b1a99b808626db68&dest_id=-2426399&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1785138229&srpvid=56a636563b0c0dc5&type=total&ucfs=1&" target="_blank" rel="noopener">Booking.com</a>
+    </div>
+    <p class="disclaimer">This site is an independent showcase for Ananda Bungalows. All bookings, availability, and rates are handled directly by Airbnb and Booking.com on their respective platforms.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Reveal on scroll
+  var revealEls = document.querySelectorAll('.reveal, .reveal-photo, .reveal-mark');
+  if (prefersReduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function (el) { el.classList.add('is-in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+
+  // Hero scroll-expand reveal (background fades out, property photo grows to fill the stage)
+  (function () {
+    var section = document.getElementById('heroExpand');
+    var bg = document.getElementById('heroExpandBg');
+    var media = document.getElementById('heroExpandMedia');
+    var scrim = document.getElementById('heroExpandScrim');
+    var content = document.getElementById('heroExpandContent');
+    var skip = document.getElementById('heroSkip');
+    var words = document.querySelectorAll('.hero-expand__word, .hero-expand__logo');
+    if (!section || !bg || !media || !scrim || !content) return;
+
+    if (prefersReduced) return; // CSS default state already shows a static, fully-visible hero
+
+    section.classList.add('js-active');
+    content.inert = true;
+
+    var progress = 0;
+    var fullyExpanded = false;
+    var showContent = false;
+    var touchStartY = 0;
+    var startW = 260;
+    var startH = 340;
+
+    function clamp(v, min, max) { return Math.min(Math.max(v, min), max); }
+
+    function render() {
+      var vw = window.innerWidth;
+      var vh = window.innerHeight;
+      var w = startW + progress * (vw - startW);
+      var h = startH + progress * (vh - startH);
+      media.style.width = w + 'px';
+      media.style.height = h + 'px';
+      media.style.borderRadius = (16 * (1 - progress)) + 'px';
+      bg.style.opacity = String(1 - progress);
+      scrim.style.opacity = String(Math.max(0.12, 0.55 - progress * 0.43));
+
+      // Words and logo fade out as the media takes over the screen.
+      var wordFade = clamp(progress / 0.35, 0, 1);
+      words.forEach(function (el) {
+        el.style.opacity = String(1 - wordFade);
+      });
+    }
+
+    function setShowContent(next) {
+      showContent = next;
+      content.classList.toggle('is-visible', showContent);
+      // Keep the tagline/CTA buttons out of the tab order while they're
+      // faded out — opacity/pointer-events alone don't stop keyboard focus.
+      content.inert = !showContent;
+    }
+
+    function setFullyExpanded(next) {
+      fullyExpanded = next;
+      section.classList.toggle('is-expanded', fullyExpanded);
+      if (skip) skip.inert = fullyExpanded;
+    }
+
+    function advance(delta) {
+      progress = clamp(progress + delta, 0, 1);
+      render();
+      if (progress >= 1) {
+        setFullyExpanded(true);
+        setShowContent(true);
+      } else if (progress < 0.75) {
+        setShowContent(false);
+      }
+    }
+
+    function collapse() {
+      setFullyExpanded(false);
+      setShowContent(false);
+    }
+
+    render();
+
+    window.addEventListener('wheel', function (e) {
+      if (fullyExpanded) {
+        if (e.deltaY < 0 && window.scrollY <= 5) {
+          collapse();
+          e.preventDefault();
+        }
+        return;
+      }
+      e.preventDefault();
+      advance(e.deltaY * 0.0009);
+    }, { passive: false });
+
+    window.addEventListener('scroll', function () {
+      if (!fullyExpanded) window.scrollTo(0, 0);
+    });
+
+    // Keyboard users (no wheel/touch input) can still drive the expand
+    // animation with the usual scroll keys, instead of being stuck at the
+    // hero with only the "Skip intro" link as an escape route.
+    var keyStep = { ' ': 0.12, 'Spacebar': 0.12, 'PageDown': 0.12, 'ArrowDown': 0.05, 'Down': 0.05, 'End': 1 };
+    var keyStepUp = { 'PageUp': -0.12, 'ArrowUp': -0.05, 'Up': -0.05, 'Home': -1 };
+    window.addEventListener('keydown', function (e) {
+      if (fullyExpanded) return;
+      if (Object.prototype.hasOwnProperty.call(keyStep, e.key)) {
+        e.preventDefault();
+        advance(keyStep[e.key]);
+      } else if (Object.prototype.hasOwnProperty.call(keyStepUp, e.key)) {
+        e.preventDefault();
+        advance(keyStepUp[e.key]);
+      }
+    });
+
+    window.addEventListener('touchstart', function (e) {
+      touchStartY = e.touches[0].clientY;
+    }, { passive: true });
+
+    window.addEventListener('touchmove', function (e) {
+      if (!touchStartY) return;
+      var touchY = e.touches[0].clientY;
+      var deltaY = touchStartY - touchY;
+      if (fullyExpanded) {
+        if (deltaY < -20 && window.scrollY <= 5) {
+          collapse();
+          e.preventDefault();
+        }
+        return;
+      }
+      e.preventDefault();
+      var scrollFactor = deltaY < 0 ? 0.008 : 0.005;
+      advance(deltaY * scrollFactor);
+      touchStartY = touchY;
+    }, { passive: false });
+
+    window.addEventListener('touchend', function () { touchStartY = 0; });
+
+    window.addEventListener('resize', render);
+
+    if (skip) {
+      skip.addEventListener('click', function (e) {
+        e.preventDefault();
+        progress = 1;
+        render();
+        setFullyExpanded(true);
+        setShowContent(true);
+        var target = document.getElementById('intro');
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    }
+  })();
+
+  // Lazy-load + play the island video only while it's on screen
+  var islandVideo = document.getElementById('islandVideo');
+  if (islandVideo && !prefersReduced && 'IntersectionObserver' in window) {
+    var islandVideoLoaded = false;
+    var videoIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          if (!islandVideoLoaded) {
+            islandVideoLoaded = true;
+            islandVideo.load();
+          }
+          islandVideo.play().catch(function () {});
+        } else {
+          islandVideo.pause();
+        }
+      });
+    }, { threshold: 0.25 });
+    videoIO.observe(islandVideo);
+  }
+
+  // Floating book bar
+  var floatBar = document.getElementById('floatBar');
+  var hero = document.getElementById('heroExpand');
+  var footer = document.getElementById('footer');
+
+  if (floatBar && hero && 'IntersectionObserver' in window) {
+    var heroIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          floatBar.classList.remove('is-visible');
+        } else {
+          floatBar.classList.add('is-visible');
+        }
+      });
+    }, { threshold: 0 });
+    heroIO.observe(hero);
+
+    var footerIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        floatBar.classList.toggle('is-hidden-cta', entry.isIntersecting);
+      });
+    }, { threshold: 0.1 });
+    if (footer) footerIO.observe(footer);
+  }
+
+  // Subtle cinematic parallax on full-bleed photos
+  var parallaxEls = Array.prototype.slice.call(document.querySelectorAll('img[data-parallax]'));
+  if (!prefersReduced && parallaxEls.length) {
+    var ticking = false;
+    var updateParallax = function () {
+      var viewportH = window.innerHeight;
+      parallaxEls.forEach(function (el) {
+        var section = el.parentElement;
+        var rect = section.getBoundingClientRect();
+        if (rect.bottom < 0 || rect.top > viewportH) return; // off-screen, skip
+        var factor = parseFloat(el.getAttribute('data-parallax')) || 0.15;
+        var offset = rect.top * factor;
+        el.style.transform = 'translateY(' + offset.toFixed(1) + 'px)';
+      });
+      ticking = false;
+    };
+    window.addEventListener('scroll', function () {
+      if (!ticking) {
+        window.requestAnimationFrame(updateParallax);
+        ticking = true;
+      }
+    }, { passive: true });
+    updateParallax();
+  }
+})();
+</script>
+
+</body>
+</html>
